@@ -1,0 +1,32 @@
+# Virtual Environment
+idvs_env/
+
+# Datasets
+datasets/
+
+# Models
+models/
+
+# Outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Music files
+music/calm/
+music/happy/
+music/normal/
+music/alarm.wav
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
